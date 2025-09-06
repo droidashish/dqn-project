@@ -1,0 +1,10 @@
+pandas
+matplotlib
+gym
+pyvirtualdisplay
+livelossplot
+pickle
+random
+argparse
+numpy
+
